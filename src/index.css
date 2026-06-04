@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+
+  --color-gold: #c9a050;
+  --color-gold-dim: rgba(201, 160, 80, 0.6);
+  --color-gold-light: rgba(201, 160, 80, 0.15);
+  --color-bg-brown: #1a0f0a;
+  --color-card-brown: #2d1e18;
+}
+
+:root {
+  --bg-brown: #1a0f0a;
+  --card-brown: #2d1e18;
+  --gold: #c9a050;
+  --gold-dim: rgba(201, 160, 80, 0.6);
+  --gold-light: rgba(201, 160, 80, 0.15);
+}
+
+/* Custom visual helper to keep mobile category list scroll-bars clean but accessible */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: rgba(201, 160, 80, 0.25);
+  border-radius: 9999px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}

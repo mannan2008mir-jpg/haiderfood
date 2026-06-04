@@ -1,0 +1,6 @@
+{
+  "name": "Haider Fast Food & BBQ",
+  "description": "Premium restaurant website for Haider Fast Food & BBQ with a modern interface, interactive menu, and a high-conversion WhatsApp ordering system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
